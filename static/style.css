@@ -1,0 +1,68 @@
+/* Reset some basic styles */
+body, h1, h2, label, input {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; 
+    color: #333;
+}
+
+/* Container for the form */
+.container {
+    max-width: 600px; 
+    margin: 50px auto; 
+    padding: 20px; 
+    background-color: #fff; 
+    border-radius: 8px; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); 
+}
+
+/* Title styles */
+h1 {
+    text-align: center; /* Center the title */
+    margin-bottom: 20px; /* Space below the title */
+}
+
+/* Form label styles */
+label {
+    display: block; /* Block display for labels */
+    margin-bottom: 5px; /* Space below labels */
+    font-weight: bold; /* Bold font for labels */
+}
+
+/* Input styles */
+input[type="number"],
+input[type="submit"] {
+    width: 100%; /* Full width for input fields */
+    padding: 10px; /* Padding inside input fields */
+    margin-bottom: 15px; /* Space below input fields */
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 4px; /* Rounded corners for inputs */
+    font-size: 16px; /* Font size for input text */
+}
+
+/* Input styles for submit button */
+input[type="submit"] {
+    background-color: #4CAF50; /* Green background for the submit button */
+    color: white; /* White text color */
+    border: none; /* No border for submit button */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Transition effect for hover */
+}
+
+/* Change background color on hover for the submit button */
+input[type="submit"]:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+/* Result heading styles */
+h2 {
+    text-align: center; /* Center the result heading */
+    margin-top: 20px; /* Space above the result heading */
+    color: #4CAF50; /* Green color for the result */
+}

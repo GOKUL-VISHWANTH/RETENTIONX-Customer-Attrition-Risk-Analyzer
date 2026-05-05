@@ -1,0 +1,14 @@
+
+venv/
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.csv
+*.xlsx
+*.zip
+*.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+*.DS_Store
